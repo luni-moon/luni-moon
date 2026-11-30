@@ -39,9 +39,9 @@
 
 ### My Recent YouTube Videos (All of my Channels)
 <!-- BLOG-POST-LIST:START -->
+- [Don&#39;t Touch Jolt](https://www.youtube.com/watch?v=LJGwT07F9fw)
 - [yes yes uwu owo](https://www.youtube.com/watch?v=rPlQaTFhNiI)
 - [Screw AFKers](https://www.youtube.com/watch?v=W81U6VRBu24)
 - [Toxtricity is not broken! Trust &lpar;not clickbait&rpar; &lpar;gone wrong&rpar;](https://www.youtube.com/watch?v=Fw23Q0ri01s)
 - [&quot;they&#39;re saying it&#39;s the greatest flip of all time. i haven&#39;t seen any flip better than this flip&quot;](https://www.youtube.com/watch?v=50Mf2Nh1SaE)
-- [Legendary Copypasta Gameplay](https://www.youtube.com/watch?v=69jB1Wkn1UM)
 <!-- BLOG-POST-LIST:END -->
