@@ -39,9 +39,9 @@
 
 ### My Recent YouTube Videos (All of my Channels)
 <!-- BLOG-POST-LIST:START -->
+- [l-empoleon-deez nuts](https://www.youtube.com/watch?v=1Jpb1L_1F8w)
 - [Bleh I cant name videos](https://www.youtube.com/watch?v=I1-CrmFTsI4)
 - [Don&#39;t Touch Jolt](https://www.youtube.com/watch?v=LJGwT07F9fw)
 - [yes yes uwu owo](https://www.youtube.com/watch?v=rPlQaTFhNiI)
 - [Screw AFKers](https://www.youtube.com/watch?v=W81U6VRBu24)
-- [Toxtricity is not broken! Trust &lpar;not clickbait&rpar; &lpar;gone wrong&rpar;](https://www.youtube.com/watch?v=Fw23Q0ri01s)
 <!-- BLOG-POST-LIST:END -->
