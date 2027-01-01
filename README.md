@@ -30,10 +30,10 @@
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5](https://github.com/LinkFarore/Fusion3DS/issues/5#issuecomment-8275065866) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
-2. 🗣 Commented on [#5](https://github.com/LinkFarore/Fusion3DS/issues/5#issuecomment-8272217512) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
-3. ❗ Opened issue [#5](https://github.com/LinkFarore/Fusion3DS/issues/5) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
-4. ❗ Opened issue [#72](https://github.com/3DS-RPC/3DS-RPC/issues/72) in [3DS-RPC/3DS-RPC](https://github.com/3DS-RPC/3DS-RPC)
+1. 🗣 Commented on [#5](https://github.com/LinkFarore/Fusion3DS/issues/5#issuecomment-8292474974) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
+2. 🗣 Commented on [#5](https://github.com/LinkFarore/Fusion3DS/issues/5#issuecomment-8275065866) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
+3. 🗣 Commented on [#5](https://github.com/LinkFarore/Fusion3DS/issues/5#issuecomment-8272217512) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
+4. ❗ Opened issue [#5](https://github.com/LinkFarore/Fusion3DS/issues/5) in [LinkFarore/Fusion3DS](https://github.com/LinkFarore/Fusion3DS)
 5. ❗ Opened issue [#2](https://github.com/RainingChain/pokemoncompletion/issues/2) in [RainingChain/pokemoncompletion](https://github.com/RainingChain/pokemoncompletion)
 <!--END_SECTION:activity-->
 
